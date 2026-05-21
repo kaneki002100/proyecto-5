@@ -1,0 +1,37 @@
+body{
+    background-color: green;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+
+}
+    
+.container{ 
+    background-color: aqua;
+    height: auto;
+    width: 100%;
+}
+#output{
+    background-color: rgb(220, 43, 226);
+    height: 100%;
+    width: 50%;
+}
+.contenedor-grande{
+    background-color: #0000ff;
+    height: 300px;
+}
+
+.contenedor-uno{ 
+    background-color: #00ff00;
+    margin-left: 20%;
+    width: 50%;
+    height: 40%;
+}
+
+.contenedor-dos{
+    background-color: #ff0000;
+    margin-left: 60%;
+    width: 30%;
+    height: 100px;
+}
